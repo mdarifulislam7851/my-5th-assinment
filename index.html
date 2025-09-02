@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Hot Line</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="./assets/coin.png" type="image/x-icon">
+    <link rel="stylesheet" href="./style/style.css">
+
+</head>
+<body>
+    <nav id="navbar" class=" m-auto flex justify-between justify-items-center mt-5 w-[1200px] h-20">
+        <div id="navbarleft" class=" flex gap-4">
+            <img class="navbarleft-img h-10 w-10 mt-3" src="./assets/logo.png" alt="">
+            <h1 class="text-3xl items-center font-semibold"> Emergency <br>Service </h1>
+
+        </div>
+
+        <div id="navbarright" class=" flex justify-between h-15 w-100 gap-1">
+            <div id="nav-card1" class="flex gap-3 border-2 bg-cyan-200 w-20 h-10 mt-1 p-2 rounded-2xl" >
+                <h5 id="heart" class="font-bold ">0</h5>
+                <img class="nav-card1-img h-5 w-5 mt-0.5  " src="./assets/heart.png" alt="">
+
+            </div>
+            <div id="nav-card2" class="flex gap-2 border-2 bg-blue-200 w-20 h-10 mt-1 p-2 rounded-2xl">
+                <h5 id="coin" class=" font-bold">100</h5>
+                <img class="nav-card2-img w-5 h-5 mt-0.5" src="./assets/coin.png" alt="">
+
+            </div>
+            <div id="nav-card3" class="flex gap-2 border-2 bg-green-600 w-20 h-10 mt-1 p-2 rounded-2xl">
+                <h5 class=" font-semibold"><span id="copy">2</span> Copy</h5>
+            </div>
+
+        </div>
+
+    </nav>
+    <header id="banner" class="justify-items-center h-40 w-[1200px] m-auto border-2 border-green-500 bg-emerald-200 p-2">
+        <img class="h-15 w-25 items-center mt-1" src="./assets/logo-dark.png" alt="">
+        <h2 class="font-bold text-2xl mt- 3">Emergency Service Directory</h2>
+        <p>Government Emergency Service at Your Fingertip-A Project by Government of the People's Republic of Bangladesh</p>
+
+    </header>
+    <main id="main" class="m-auto w-[1200px] flex gap-5">
+        <div id="main-cardleft" class="w-[900px] gap-3 grid grid-cols-3  border-y-indigo-300 m-3">
+            <div id="main-card1" class="flex  bg-cyan-200">
+                <div id="card1-left">
+                    <img class="h-10 w-10" src="./assets/emergency.png" alt="">
+                    <h2 class="font-bold">National Emergency Number</h2>
+                    <p>National Emergency</p>
+                    <h1 class="font-bold">999</h1>
+                    <p class="shadow-2xl bg-green-50 w-10 rounded-1xl">All</p>
+                    <aside  class="flex gap-2">                
+                        <button id="button1" class="h-6 w-30 rounded-1xl bg-green-200 ">Copy</button>
+                        <button id="button2" class="h-6 w-30 rounded-1xl bg-blue-200 ">Call</button>
+                    </aside>
+
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+            </div>
+            <div id="main-card2" class="flex  bg-cyan-200">
+                <div id="card2-left">
+                    <img class="h-10 w-10" src="./assets/police.png" alt="">
+                    <h2 class="font-bold">Police Helpline Number</h2>
+                    <p>Police</p>
+                    <h1 class="font-bold">999</h1>
+                    <p class="shadow-2xl w-15 bg-green-50">Police</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl ">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl">Call</button>
+                    </aside>
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card3" class="flex  bg-cyan-200">
+                <div id="card3-left ">
+                    <img class="h-10 w-10" src="./assets/fire-service.png" alt="">
+                    <h2 class="font-bold">Fire Service Number</h2>
+                    <p>Fire Service</p>
+                    <h1 class="font-bold">999</h1>
+                    <p class="shadow-2xl w-15 bg-green-50">Fire</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl">Call</button>
+                    </aside>
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card4" class=" flex  bg-cyan-200">
+                <div id="card4-left ">
+                    <img class="h-10 w-10" src="./assets/ambulance.png" alt="">
+                    <h2 class="font-bold">Ambulance Service</h2>
+                    <p>Ambulance</p>
+                    <h1 class="font-bold">1994-999999</h1>
+                    <p class="shadow-2xl w-15 bg-green-50">Health</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl ">Call</button>
+                    </aside>
+
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card5" class=" flex  bg-cyan-200">
+                <div id="card5-left ">
+                    <img class="h-10 w-10" src="./assets/emergency.png" alt="">
+                    <h2 class="font-bold">Women & Child Helpline</h2>
+                    <p>Women & Child Helpline</p>
+                    <h1 class="font-bold">109</h1>
+                    <p class="shadow-2xl w-15 bg-green-50">Help</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl">Call</button>
+                    </aside>
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card6" class="flex bg-cyan-200">
+                <div id="card6-left ">
+                    <img class="h-10 w-10" src="./assets/emergency.png" alt="">
+                    <h2 class="font-bold">Anti-Corruption Helpline</h2>
+                    <p>Anti-Corruption</p>
+                    <h1 class="font-bold">106</h1>
+                    <p class="shadow-2xl w-15 bg-green-50">Govt.</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl">Call</button>
+                    </aside>
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card7" class="flex bg-cyan-200">
+                <div id="card7-left ">
+                    <img class="h-10 w-10" src="./assets/emergency.png" alt="">
+                    <h2 class="font-bold">Electricity Helpline</h2>
+                    <p>Electricity Outage</p>
+                    <h1 class="font-bold">16216</h1>
+                    <p class=" w-20 bg-green-50">Electricity</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl ">Call</button>
+                    </aside>
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card8" class="flex  bg-cyan-200">
+                <div id="card8-left ">
+                    <img class="h-10 w-10" src="./assets/brac.png" alt="">
+                    <h2 class="font-bold">Brac Helpline</h2>
+                    <p>Brac</p>
+                    <h1 class="font-bold">16445</h1>
+                    <p class=" w-15 bg-green-50">NGO</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl">Call</button>
+                    </aside>
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+            <div id="main-card9" class="flex  bg-cyan-200">
+                <div id="card9-left ">
+                    <img class="h-10 w-10" src="./assets/Bangladesh-Railway.png" alt="">
+                    <h2 class="font-bold">Bangladesh Railway Helpline</h2>
+                    <p>National Emergency</p>
+                    <h1 class="font-bold">163</h1>
+                    <p class=" w-15 bg-green-50">Travel</p>
+                    <aside class="flex gap-2">
+                         <button id="button1" class="h-6 w-30 bg-green-200 rounded-1xl">Copy</button>
+                         <button id="button2" class="h-6 w-30 bg-blue-200 rounded-1xl">Call</button>
+                    </aside>
+
+                </div>
+                <div id="heart-card">
+                    <img class="h-5 w-10" src="./assets/heart.png" alt="">
+                </div>
+
+            </div>
+
+        </div>
+        <div id="main-cardright" class=" m-3 w-[300px] border-2 border-amber-100 flex justify-between">
+            <h1>Call History</h1>
+            <button class="h-10 w-20 rounded-2xl bg-blue-200 ">Clear</button>
+
+
+        </div>
+    </main>
+<script src="./index.js"></script>
+    
+</body>
+</html>
